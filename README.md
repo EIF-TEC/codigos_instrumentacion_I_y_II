@@ -14,6 +14,8 @@ un solo lugar, en lugar de mantener copias duplicadas en cada repositorio.
 ```
 instrumentacion_I/
     L02/ ... L06/     Código de cada práctica (Arduino .ino + Python .py)
+    proyectos_finales/ Sketches de las prácticas del proyecto final
+                       (repositorio proyectos-finales-instru-I), uno por carpeta
     distancia/        Ejemplo adicional (sensor de distancia)
     BMP280_wire/      Ejemplo adicional (BMP280 por I2C)
     data.csv          Datos de ejemplo
